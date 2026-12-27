@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+    (function () {
+      var k = "rosiere-promo-theme";
+      var s = localStorage.getItem(k);
+      var t = s === "light" || s === "dark" ? s : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RosieRE — 15 AI agents, one client journey</title>
+  <meta name="description" content="Case study: RosieRE at Wellspring Suites—Pipedrive onboarding, office matching, and human-reviewed follow-ups." />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css?v=theme-shots" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header wrap">
+    <div class="header-bar">
+      <div class="brand-row">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22c4-3 7-6.5 7-11a7 7 0 1 0-14 0c0 4.5 3 8 7 11Z"/>
+            <path d="M12 13c1.8-1.2 3-2.5 3-4.3A3 3 0 0 0 9 8.7c0 1.8 1.2 3.1 3 4.3Z"/>
+          </svg>
+        </span>
+        <div class="brand-text">
+          <p class="kicker">Product case study</p>
+          <h1>RosieRE <span class="pill">Wellspring Suites</span></h1>
+        </div>
+      </div>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro-showcase wrap" aria-labelledby="hero-title">
+      <div class="intro-showcase__grid">
+        <header class="intro-showcase__head">
+          <h2 id="hero-title">15 AI agents. <span class="headline-accent">One connected client journey.</span></h2>
+        </header>
+
+        <div class="intro-showcase__body">
+          <p class="lead">
+            RosieRE runs client onboarding, office matching, and follow-up preparation for Wellspring Suites.
+            It is built on Pipedrive, used every day, and replaces earlier Make.com and n8n automations with a custom TypeScript platform.
+          </p>
+          <p class="byline">
+            <strong>Wellspring Suites</strong> is the client: a therapy-office matching practice that uses RosieRE every day for onboarding, matching, and follow-up preparation—with human review before messages go out.
+          </p>
+          <div class="cta-row hero-cta">
+            <a class="btn btn-primary" href="https://github.com/CurlyBracesAI/andrew-collecott-profile">See how I build</a>
+            <a class="btn btn-ghost" href="https://www.wellspringsuites.com/">Wellspring Suites</a>
+          </div>
+          <ul class="stat-row" aria-label="Key facts">
+            <li>15 AI agents</li>
+            <li>In daily use</li>
+            <li>~30 hours saved weekly</li>
+          </ul>
+        </div>
+
+        <aside class="intro-showcase__rail" aria-label="Partners and follow-ups column">
+          <div class="rail-surface">
+            <img
+              class="theme-shot theme-shot--ui-dark"
+              src="assets/screenshots/dashboard-partners-morning-legacy.png?v=20261227-rail-anchor"
+              width="609"
+              height="931"
+              loading="lazy"
+              alt="Partner check-in, Morning Follow-ups, and backlog triage cards."
+            />
+            <img
+              class="theme-shot theme-shot--ui-light"
+              src="assets/screenshots/dashboard-partners-morning-light.png?v=20261227"
+              width="609"
+              height="931"
+              loading="lazy"
+              alt="Partner check-in, Morning Follow-ups, and backlog triage cards."
+            />
+          </div>
+        </aside>
+
+        <figure class="intro-showcase__screen">
+          <div class="shot-frame shot-frame--primary">
+            <img
+              class="theme-shot theme-shot--ui-dark"
+              src="assets/screenshots/dashboard-dark-grid.png"
+              width="1247"
+              height="933"
+              alt="RosieRE onboarding dashboard in dark mode: shortlist, introduction, and tour workflow cards connected to Pipedrive, each run on demand."
+              fetchpriority="high"
+            />
+            <img
+              class="theme-shot theme-shot--ui-light"
+              src="assets/screenshots/dashboard-light-full.png"
+              width="1327"
+              height="932"
+              alt="RosieRE onboarding dashboard in light mode: shortlist, introduction, and tour workflow cards connected to Pipedrive, each run on demand."
+              loading="lazy"
+            />
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap journey-section" aria-labelledby="journey-title">
+      <div class="section-head">
+        <h3 id="journey-title">What it does</h3>
+        <p>An overview of the journey Rosie supports. Wellspring Suites triggers each stage when it is needed; many steps prepare drafts or CRM updates rather than sending on their own.</p>
+      </div>
+      <div class="panel">
+        <div class="workflow" role="list" aria-label="Client journey">
+          <div class="step" role="listitem">
+            <span class="step-num" aria-hidden="true">1</span>
+            <strong>Inquiry</strong>
+          </div>
+          <div class="step" role="listitem">
+            <span class="step-num" aria-hidden="true">2</span>
+            <strong>Understand requirements</strong>
+          </div>
+          <div class="step" role="listitem">
+            <span class="step-num" aria-hidden="true">3</span>
+            <strong>Match offices</strong>
+          </div>
+          <div class="step" role="listitem">
+            <span class="step-num" aria-hidden="true">4</span>
+            <strong>Prepare shortlists</strong>
+          </div>
+          <div class="step" role="listitem">
+            <span class="step-num" aria-hidden="true">5</span>
+            <strong>Introductions &amp; tours</strong>
+          </div>
+          <div class="step" role="listitem">
+            <span class="step-num" aria-hidden="true">6</span>
+            <strong>Prepare follow-ups</strong>
+          </div>
+        </div>
+        <p class="workflow-note">
+          The live dashboard offers distinct on-demand runs—for example new-intake shortlists, survey or email updates, introduction drafts, tour activities, triage notes, partner check-ins, plus a three-step Morning Follow-ups flow (update saved history, plan next actions, write email and SMS drafts).
+        </p>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="daily-title">
+      <div class="section-head">
+        <h3 id="daily-title">Daily follow-up preparation</h3>
+        <p>How Rosie keeps active searches moving without replacing human judgment on outbound messages.</p>
+      </div>
+      <div class="split">
+        <article class="panel">
+          <ol>
+            <li><strong>Update summaries</strong> — refreshes each client’s saved office history and short notes in Pipedrive.</li>
+            <li><strong>Make decisions</strong> — chooses the next sensible action per office conversation using the latest messages.</li>
+            <li><strong>Write drafts</strong> — prepares consolidated email and optional SMS drafts for review.</li>
+          </ol>
+        </article>
+        <article class="panel">
+          <h4 class="visually-hidden">Safeguards</h4>
+          <ul class="checks">
+            <li>Sender identity, recipient, and privacy checks run before anything is sent from the Morning screen.</li>
+            <li>Missing or uncertain information can surface as a private note or review warning—not always a hard stop. When details are still fuzzy but grounded, Rosie may still prepare a useful draft with a clear “check before sending” flag.</li>
+            <li>Serious stops remain for unknown recipients, privacy issues, and similar hard limits.</li>
+          </ul>
+        </article>
+      </div>
+      <figure class="shot-hero shot-hero--section shot-hero--morning">
+        <div class="shot-frame">
+          <img
+            class="theme-shot theme-shot--ui-dark"
+            src="assets/screenshots/morning-followups-fictional-dark.png?v=20261227-aspect"
+            width="854"
+            height="674"
+            loading="lazy"
+            alt="Morning Follow-ups in dark mode with fictional client names only."
+          />
+          <img
+            class="theme-shot theme-shot--ui-light"
+            src="assets/screenshots/morning-followups-fictional.png?v=20261227-fictional"
+            width="854"
+            height="893"
+            loading="lazy"
+            alt="Morning Follow-ups in light mode with fictional client names only."
+          />
+        </div>
+      </figure>
+    </section>
+
+    <section class="wrap" aria-labelledby="control-title">
+      <div class="section-head">
+        <h3 id="control-title">Where people stay in control</h3>
+      </div>
+      <div class="panel">
+        <ul class="checks">
+          <li><strong>Welcome &amp; acknowledgments</strong> — the full intake run can send the initial shortlist email and SMS when production settings allow; some SMS acknowledgment paths are automatic as well. That is the main automatic client outreach path.</li>
+          <li><strong>Later outreach</strong> — introduction, partner notification, follow-up, and most Morning output is typically drafted as <em>unsent</em> Pipedrive activities for Wellspring Suites to review, edit, and send.</li>
+          <li><strong>No public product</strong> — this page describes an internal operations platform, not a sign-up service for other CRMs.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="example-title">
+      <div class="section-head">
+        <h3 id="example-title">Show it</h3>
+        <p>Synthetic content only—no real clients, offices, or production data.</p>
+      </div>
+      <div class="panel example-grid">
+        <div>
+          <p class="example-label">Illustrative example</p>
+          <article class="mock-card">
+            <h4>Riverside Therapy Collective</h4>
+            <p class="mock-meta">Shortlist excerpt · Fictional client &amp; offices</p>
+            <p><span class="mock-tag">Match 1</span> Harbor Lane Suites — Midtown west · Part-time weekdays</p>
+            <p>Calm shared suite with afternoon availability; fits budget and elevator access request. Tuesday–Thursday until 4&nbsp;pm.</p>
+            <p><span class="mock-tag">Match 2</span> Willow &amp; 9th Practice Loft — Chelsea</p>
+            <p>Windowed room with morning availability; listed clearly in the Why line for review.</p>
+          </article>
+        </div>
+        <div>
+          <p class="example-label">Illustrative example</p>
+          <article class="mock-card">
+            <h4>Morning draft (unsent)</h4>
+            <p class="mock-meta">Prepared for human review · Fictional</p>
+            <div class="mock-draft">To: client@example.invalid
+Subject: Following up on Harbor Lane
+
+Hi Jordan,
+
+Thanks for letting us know Harbor Lane works for a tour. I'll confirm
+with the owner and come back with times.
+
+— Wellspring Suites</div>
+            <span class="warning-chip">Check before sending — illustrative review flag</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="built-title">
+      <div class="section-head">
+        <h3 id="built-title">Built for Wellspring Suites</h3>
+        <p>Wellspring Suites relies on RosieRE for delivery and day-to-day operation of client onboarding and office matching.</p>
+      </div>
+      <article class="panel">
+        <p>
+          The codebase is a deliberate rebuild of legacy Make.com onboarding automations into Node.js and TypeScript, with LangChain for structured AI calls and optional Langfuse tracing in production.
+          Durable Morning and shortlist-save data uses PostgreSQL in the deployed app.
+        </p>
+        <p class="tech-line">TypeScript · Pipedrive · PostgreSQL · LangChain · Langfuse</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/CurlyBracesAI/andrew-collecott-profile">See how I build</a>
+          <a class="btn btn-ghost" href="https://www.wellspringsuites.com/">Wellspring Suites</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>RosieRE promotional case study for Wellspring Suites</p>
+    <p>© Wellspring Suites.</p>
+  </footer>
+  <script src="theme.js" defer></script>
+</body>
+</html>
