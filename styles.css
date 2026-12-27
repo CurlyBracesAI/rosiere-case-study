@@ -796,3 +796,31 @@ html[data-theme="dark"] .warning-chip {
 .site-footer p {
   margin: 0 0 0.5rem;
 }
+/* Phone: one column, so the words get the full width */
+@media (max-width: 719px) {
+  .intro-showcase__grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "head"
+      "body"
+      "screen"
+      "rail";
+  }
+
+  .intro-showcase__rail {
+    grid-row: auto;
+    justify-self: center;
+    max-width: 20rem;
+  }
+
+  .rail-surface {
+    position: static;
+    overflow: hidden;
+  }
+
+  .rail-surface .theme-shot {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+}
